@@ -23,7 +23,7 @@
     <nav class="nav-shell" aria-label="Primary navigation">
       <a class="brand" href="index.html" aria-current="page"><span>MH</span> Muhammad Hakim <i>/ Portfolio</i></a>
       <div class="nav-links">
-        <a href="#about">About</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="resume.html">Resume</a><a href="https://github.com/Xaknm-Hakim" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/muhammad-hakim-zaaba" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#leadership">Leadership</a><a href="resume.html">Resume</a><a href="https://github.com/Xaknm-Hakim" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/muhammad-hakim-zaaba" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
     </nav>
   </header>
@@ -63,31 +63,43 @@
       <div class="section-heading" data-reveal data-reveal-group="projects"><p class="kicker">02 / selected engineering work</p><h2 id="projects-title">Software and infrastructure,<br><span>built to solve real problems.</span></h2></div>
       <div class="systems-grid">
         <article class="system-card featured" data-reveal data-reveal-group="projects">
-          <div class="card-index">PROJECT-01 <span>PRODUCT / V3.2 IMPLEMENTED</span></div><h3>PersonalHub</h3>
-          <p>A privately hosted, single-owner productivity platform that brings tasks, assignments, projects, notes, and planning into one canonical workspace.</p>
-          <p class="contribution">The application combines a Next.js and TypeScript interface with domain services, Prisma/PostgreSQL, a versioned scoped-token API, and deployment, backup, and recovery tooling. Its manual Google Calendar projection is one-way and limited to eligible dated tasks and assignments.</p>
-          <ul class="tech-list" aria-label="PersonalHub technologies"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker</li><li>Terraform</li><li>Ansible</li><li>Google Calendar API</li></ul>
-          <div class="project-links"><a class="repo-link" href="https://github.com/Xaknm-Hakim/PersonalHub" target="_blank" rel="noopener noreferrer">Repository <span>↗</span></a><a class="repo-link" href="https://github.com/Xaknm-Hakim/PersonalHub/blob/main/docs/API.md" target="_blank" rel="noopener noreferrer">API contract <span>↗</span></a><a class="repo-link" href="https://github.com/Xaknm-Hakim/PersonalHub/blob/main/docs/GOOGLE-CALENDAR.md" target="_blank" rel="noopener noreferrer">Calendar design <span>↗</span></a></div>
+          <div class="card-index">PROJECT-01 <span>PRODUCT / V5.0.1</span></div><h3>PersonalHub</h3>
+          <p>A privately hosted productivity service, built and run for a single user, that keeps tasks, assignments, projects, notes, and planning in one workspace.</p>
+          <p class="contribution">I developed it with AI assistance. Terraform provisions its AWS infrastructure with every inbound port closed, GitHub Actions deploys it with rollback, and I have rehearsed restoring the database from backup.</p>
+          <ul class="tech-list" aria-label="PersonalHub technologies"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker</li><li>Terraform</li><li>Ansible</li><li>AWS</li><li>GitHub Actions</li></ul>
+          <div class="project-links"><a class="repo-link" href="https://github.com/Xaknm-Hakim/PersonalHub" target="_blank" rel="noopener noreferrer">Repository <span>↗</span></a><a class="repo-link" href="https://github.com/Xaknm-Hakim/PersonalHub/blob/main/docs/INFRASTRUCTURE.md" target="_blank" rel="noopener noreferrer">Infrastructure <span>↗</span></a><a class="repo-link" href="https://github.com/Xaknm-Hakim/PersonalHub/blob/main/docs/API.md" target="_blank" rel="noopener noreferrer">API contract <span>↗</span></a></div>
         </article>
         <article class="system-card" data-reveal data-reveal-group="projects">
-          <div class="card-index">PROJECT-02 <span>APPLICATION / SELF-HOSTING</span></div><h3>StudexHub</h3>
-          <p>An academic management application for semesters, courses, assignments, schedules, GPA/CGPA, and notifications.</p>
-          <p class="contribution">The project pairs full-stack application development with a self-hosted Linux deployment. Separate Monitoring and mini-control-plane repositories add service visibility and selected, access-gated operations.</p>
-          <ul class="tech-list" aria-label="StudexHub technologies"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker Compose</li><li>Linux</li></ul>
-          <a class="repo-link" href="https://github.com/Xaknm-Hakim/StudexHub" target="_blank" rel="noopener noreferrer">StudexHub <span>↗</span></a>
+          <div class="card-index">PROJECT-02 <span>GOLD MEDAL / IUIC 2026</span></div><h3>GepukGo</h3>
+          <p>An existing smart ordering web app that I modernised, deployed, and presented with a teammate at the International University Innovation Competition, UTHM, in October 2026.</p>
+          <p class="contribution">GepukGo is not my original project. My part was bringing the existing app up to date, deploying it, and presenting it. The competition deployment has since been shut down, so there is no live demo.</p>
+          <ul class="tech-list" aria-label="GepukGo technologies"><li>Node.js</li><li>Express</li><li>Firestore</li></ul>
         </article>
         <article class="system-card" data-reveal data-reveal-group="projects">
-          <div class="card-index">PROJECT-03 <span>OPERATIONS / OBSERVABILITY</span></div><h3>Self-hosted operations toolkit</h3>
-          <p>A companion monitoring stack and Python control-plane bot for operating selected services and presenting useful health signals.</p>
-          <p class="contribution">Prometheus, Grafana, Alertmanager, and exporters collect and alert on service and host signals; the bot gates administrative actions and supports confirmation-oriented operations.</p>
-          <ul class="tech-list" aria-label="Operations toolkit technologies"><li>Python</li><li>Prometheus</li><li>Grafana</li><li>Alertmanager</li><li>Docker Compose</li><li>Telegram</li></ul>
+          <div class="card-index">PROJECT-03 <span>SELF-HOSTING / ARCHIVED MAY 2026</span></div><h3>StudexHub</h3>
+          <p>A collaborative academic app for semesters, courses, assignments, schedules, and GPA/CGPA, used by about 12 real users.</p>
+          <p class="contribution">I worked mainly on the backend and infrastructure, and self-hosted it with Docker Compose, Nginx, and Cloudflare Tunnel, with monitoring and alerts.</p>
+          <ul class="tech-list" aria-label="StudexHub technologies"><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker Compose</li><li>Nginx</li><li>Cloudflare Tunnel</li><li>Prometheus</li></ul>
+          <div class="project-links"><a class="repo-link" href="https://github.com/Xaknm-Hakim/StudexHub" target="_blank" rel="noopener noreferrer">Repository <span>↗</span></a></div>
+        </article>
+        <article class="system-card" data-reveal data-reveal-group="projects">
+          <div class="card-index">PROJECT-04 <span>FINAL YEAR PROJECT / IN PROGRESS</span></div><h3>DeMar</h3>
+          <p>A dengue reporting and vector-control system, now in development as a final year project.</p>
+          <p class="contribution">I lead the team and own system architecture and infrastructure. The team interviewed the Muar District Health Office (PKD Muar) as a stakeholder.</p>
+          <ul class="tech-list" aria-label="DeMar responsibilities"><li>Team lead</li><li>System architecture</li><li>Infrastructure</li></ul>
+        </article>
+        <article class="system-card" data-reveal data-reveal-group="projects">
+          <div class="card-index">PROJECT-05 <span>OPERATIONS / ARCHIVED</span></div><h3>Monitoring and Mini Control Plane</h3>
+          <p>Homelab monitoring with Telegram alerts, and a Python bot for operating selected services.</p>
+          <p class="contribution">Prometheus, Grafana, and Alertmanager collect and alert on service and host signals. The bot runs health checks and only pre-approved service actions.</p>
+          <ul class="tech-list" aria-label="Monitoring and Mini Control Plane technologies"><li>Python</li><li>Prometheus</li><li>Grafana</li><li>Alertmanager</li><li>Telegram</li><li>systemd</li></ul>
           <div class="project-links"><a class="repo-link" href="https://github.com/Xaknm-Hakim/Monitoring" target="_blank" rel="noopener noreferrer">Monitoring <span>↗</span></a><a class="repo-link" href="https://github.com/Xaknm-Hakim/mini-control-plane" target="_blank" rel="noopener noreferrer">Control plane <span>↗</span></a></div>
         </article>
         <article class="system-card" data-reveal data-reveal-group="projects">
-          <div class="card-index">PROJECT-04 <span>NETWORKING / SIMULATION</span></div><h3>Enterprise Campus Network Design</h3>
-          <p>A Cisco Packet Tracer campus-network design exploring segmented connectivity, redundant routing, central services, and failure scenarios.</p>
-          <ul class="tech-list" aria-label="Campus network technologies"><li>VLANs</li><li>OSPF</li><li>HSRP</li><li>DHCP relay</li><li>ACLs</li><li>VoIP</li><li>Failover</li></ul>
-          <a class="repo-link" href="https://github.com/Xaknm-Hakim/Network-Campus-Topology" target="_blank" rel="noopener noreferrer">Design and report <span>↗</span></a>
+          <div class="card-index">PROJECT-06 <span>NETWORKING / SIMULATION</span></div><h3>Enterprise Campus Network</h3>
+          <p>A campus network designed and failover-tested in a Cisco Packet Tracer simulation, with segmented VLANs, OSPF routing, HSRP gateway redundancy, and VoIP.</p>
+          <ul class="tech-list" aria-label="Enterprise Campus Network technologies"><li>VLANs</li><li>OSPF</li><li>HSRP</li><li>DHCP</li><li>ACLs</li><li>VoIP</li><li>Failover</li></ul>
+          <div class="project-links"><a class="repo-link" href="https://github.com/Xaknm-Hakim/Network-Campus-Topology" target="_blank" rel="noopener noreferrer">Design and report <span>↗</span></a></div>
         </article>
       </div>
     </section>
@@ -104,10 +116,27 @@
       </div>
     </section>
 
-    <section class="direction page-width" aria-labelledby="direction-title" data-reveal><p class="kicker">04 / current interests</p><div><h2 id="direction-title">Platform and infrastructure<br><span>engineering interests.</span></h2><p>Platform engineering is my primary career interest, with related interests in cloud infrastructure, Linux, networking, automation, deployment, observability, and systems reliability. These are overlapping areas I am exploring as I build experience.</p></div></section>
+    <section class="section page-width" id="leadership" aria-labelledby="leadership-title">
+      <div class="section-heading" data-reveal><p class="kicker">04 / leadership and achievements</p><h2 id="leadership-title">Leading people,<br><span>not only systems.</span></h2></div>
+      <div class="record-columns">
+        <div><h3 class="record-label">Leadership</h3><ul class="record-list">
+          <li data-reveal><p class="record-when">2026/2027</p><div><h3>President, Persatuan Pelajar Diploma (PPD), UTHM</h3><p>Lead planning and programme coordination with committee members and university staff. Previously Technical and Protocol Exco, 2025/2026.</p></div></li>
+          <li data-reveal><p class="record-when">June 2026</p><div><h3>Student Director, DipX 2026</h3><p>Led the student committee for the two-day Diploma Project Exhibition at Hab Pendidikan Tinggi Pagoh.</p></div></li>
+          <li data-reveal><p class="record-when">2026/2027</p><div><h3>Head of Technical and Logistics Unit, MHS Diploma 2026/2027, UTHM</h3></div></li>
+          <li data-reveal><p class="record-when">April 2026 – present</p><div><h3>Board Member (Auditor I), Persatuan Urban Theatrum (NGO)</h3></div></li>
+        </ul></div>
+        <div><h3 class="record-label">Achievements and education</h3><ul class="record-list">
+          <li data-reveal><p class="record-when">October 2026</p><div><h3>Gold medal, IUIC 2026</h3><p>International University Innovation Competition, UTHM, with GepukGo, an existing project I modernised, deployed, and presented with a teammate.</p></div></li>
+          <li data-reveal><p class="record-when">2025/2026</p><div><h3>Dean’s List, Semester I and Semester II</h3><p>GPA 3.81 in Semester I and 3.71 in Semester II.</p></div></li>
+          <li data-reveal><p class="record-when">July 2025 – expected January 2028</p><div><h3>Diploma in Information Technology, UTHM</h3><p>CGPA 3.75.</p></div></li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section class="direction section page-width" aria-labelledby="direction-title" data-reveal><p class="kicker">05 / what I am looking for</p><div><h2 id="direction-title">Sixteen weeks of<br><span>industrial training.</span></h2><p>I am looking for a 16-week (about four months) industrial training placement in platform, cloud, or infrastructure engineering, preferably in the Klang Valley. I am currently deepening my Terraform and AWS skills.</p></div></section>
   </main>
 
-  <footer class="site-footer" id="contact" data-reveal><div class="page-width"><p><span class="signal" aria-hidden="true"></span> Let’s connect</p><div><a href="mailto:hakimz.7117@gmail.com">hakimz.7117@gmail.com</a><a href="https://github.com/Xaknm-Hakim" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/muhammad-hakim-zaaba" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></footer>
+  <footer class="site-footer" id="contact"><div class="page-width"><p><span class="signal" aria-hidden="true"></span> Let’s connect</p><div><a href="mailto:hakimz.7117@gmail.com">hakimz.7117@gmail.com</a><a href="https://github.com/Xaknm-Hakim" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/muhammad-hakim-zaaba" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0922c28b0b8d405a9d22d4adf5860e8b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
